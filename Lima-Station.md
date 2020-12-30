@@ -1,6 +1,6 @@
 Lima Station is RussStation's first custom map. It was added in January of 2020 and is considered our default map. Lima was created by SereneLily, aiming to create a greener station.
 
-image here
+![Lima Station](https://github.com/RussStation/RussStation/blob/master/wiki/lima.png)
 
 Features:
 
