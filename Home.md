@@ -4,6 +4,10 @@ Up to date with /tg/ as of November 2, 2020. Don't forget to [read the rules](ht
 
 # RussStation Exclusive Content
 
+## Custom space stations
+
+Check [[Lima Station]] and [[Cube Station]] for details and maps
+
 ## New Supply crates
 
 * Emergency
