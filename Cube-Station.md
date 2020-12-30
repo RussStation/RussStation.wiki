@@ -1,6 +1,6 @@
 Cube Station is RussStation's second custom map. It was created in October of 2020 and created by SereneLily. Cube is designed to be a Box replacement, but re-imagines the station with a more balanced layout.
 
-image here
+![Cube Station](https://github.com/RussStation/RussStation/blob/master/wiki/cube.png)
 
 Features:
 
