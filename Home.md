@@ -14,6 +14,7 @@ Check [[Lima Station]] and [[Cube Station]] for details and maps
 * [[Characters and Emotes]]
 * [[Food and Drinks]]
 * [[Lavaland]]
+* [[Dwarves]]
 * [[Miscellaneous recipes]]
 * [[Plants and Seeds]]
 * [[Supply]]
