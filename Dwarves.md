@@ -14,6 +14,7 @@
 8. [Dwarven Farming](#dwarven-farming)
 9. [Brewing / Fermenting](#brewing--fermenting)
 10. [Cows and Tanning Hide](#cows-and-tanning-hide)
+11. [Claiming Land](#claiming-land)
 
 ## About Lavaland Dwarfs 
 ![Portal](https://i.imgur.com/X8aFTxI.png)
@@ -105,7 +106,7 @@ Mushrooms are unique in that they require little to no nutrients to survive and 
 ## Brewing / Fermenting
 ![Barrel](https://i.imgur.com/adCyDbT.png)
 
-Brewing is a healing mechanic for Dwarf's, the more drunk you are the faster you heal thanks to your bronze lungs.
+Brewing is a healing mechanic for Dwarf's, the more drunk you are the faster you heal thanks to your bronze kidneys.
 
 In order to brew you need to place a plant inside a brewing barrel which are supplied to you. Simply open the barrel and put whatever plant inside and close the lid to start fermenting it, once fermented grab a mug and enjoy the spoils!
 
@@ -117,4 +118,15 @@ The cows provided to you are your main source of meat, bones, hide and milk. Pro
 1. To obtain leather you must first kill and gib a cow. 
 2. Use a sharp weapon on a hide to turn it into hairless hide.
 3. Wash the hairless hide by using water on it, to turn it into wet leather.
-4. Dry the wet leather by using it on a drying rack.
+4. Dry the wet leather by using it on the smelter. **(Make sure it is fueled. Doesn't use up any fuel to dry wet leather.)**
+
+## Claiming Land
+![Claim](https://i.imgur.com/zdEB6K8.png)
+
+Turn your tiny embarkment into a fortress by expanding!
+
+1. Locate the define turf button at the bottom right of your UI, left of the combat button. **(see image above)**
+2. Click the top right option.
+3. Lastly, choose the turf (or create a new one) you want to expand the area to. This will make the area safe from ash storms.
+
+![Turf](https://i.imgur.com/EESVEnR.png)
