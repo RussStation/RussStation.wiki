@@ -11,5 +11,4 @@ Features:
 * Centrally located med bay so you don't have to drag your bleeding body as far.
 * Atmos pipes have never been easier to stare at.
 * Maint has many twisty paths to elude the mall cops.
-* Abandoned AI satellite for the adventurous.
 * Did we mention that it's very pleasant on the eyes?
