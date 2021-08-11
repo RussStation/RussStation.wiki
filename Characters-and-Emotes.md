@@ -6,5 +6,5 @@
 * Borgs can scream and fart audibly
 * Talking indicator so people stop walking away mid sentence
 * Suicide hotkey is bindable so you can suicide while skateboarding. Sick.
-* Diona species (plant people, maybe working?)
-* No AI role! Who wants a nanny anyway
+* [[Skaven]] species
+* No roundstart AI role, if you want 1984 you gotta make it yourself
