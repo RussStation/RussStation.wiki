@@ -1,6 +1,6 @@
 # Guide to Dwarfs
 
-![Home](https://i.imgur.com/SOFfUxS.png)
+![Home](https://github.com/RussStation/RussStation/blob/master/wiki/dorf_dorm.png)
 
 ##### Contents:
 
