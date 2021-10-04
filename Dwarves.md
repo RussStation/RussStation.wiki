@@ -117,7 +117,7 @@ The cows provided to you are your main source of meat, bones, hide and milk. Pro
 
 1. To obtain leather you must first kill and gib a cow. 
 2. Use a sharp weapon on a hide to turn it into hairless hide.
-3. Wash the hairless hide by using water on it, to turn it into wet leather.
+3. Wash the hairless hide by using water on it, to turn it into wet leather. **(Right click with filled bucket.)**
 4. Dry the wet leather by using it on the smelter. **(Make sure it is fueled. Doesn't use up any fuel to dry wet leather.)**
 
 ## Claiming Land
