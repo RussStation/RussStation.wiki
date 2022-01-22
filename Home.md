@@ -6,7 +6,7 @@ Up to date with /tg/ as of September 1, 2021. Latest merged content can be viewe
 
 ## Custom space stations
 
-Check [[Lima Station]], [[Cube Station]], and [[Echo Station]] for details and maps
+Check [[Lima Station]], [[Cube Station]], [[IceCube Station]], and [[Echo Station]] for details and maps
 
 ## Custom other things
 
