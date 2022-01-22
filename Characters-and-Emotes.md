@@ -8,3 +8,4 @@
 * Suicide hotkey is bindable so you can suicide while skateboarding. Sick.
 * [[Skaven]] species
 * No roundstart AI role, if you want 1984 you gotta make it yourself
+* Gamer language - Flaunt your legendary gaming status with incomprehensible gamer lingo 
