@@ -26,6 +26,7 @@ Check [[Lima Station]], [[Cube Station]], [[IceCube Station]], and [[Echo Statio
 * Clouse (Jimmithy, the clown's pet)
 * Gondola (Camdola, the Chief Medical Officer's pet)
 * SCP-529 (?)
+* Butter dog, the dog with the butter on it
 
 ## Events
 
