@@ -1,12 +1,12 @@
 Welcome to the RussStation wiki! RussStation is a /tg/station derivative but has a lot of custom content. This wiki is a supplement to the [/tg/ wiki](https://tgstation13.org/wiki/Main_Page). Be aware that we aren't constantly up to date and their wiki may be inaccurate.
 
-Up to date with /tg/ as of March 13th, 2022. Latest merged content can be viewed [here](https://github.com/tgstation/tgstation/pulls?q=is%3Apr+merged%3A2021-06-05..2021-09-01). Don't forget to [read the rules](https://honksquad.com/ss13/)!
+Up to date with /tg/ as of March 13th, 2022. Latest merged content can be viewed [here](https://github.com/tgstation/tgstation/pulls?q=is%3Apr+merged%3A2022-02-06..2022-03-13). Don't forget to [read the rules](https://honksquad.com/ss13/)!
 
 # RussStation Exclusive Content
 
 ## Custom space stations
 
-Check [[Lima Station]], [[Cube Station]], [[IceCube Station]], and [[Echo Station]] for details and maps
+Check [[Lima Station]], [[Cube Station]], [[IceCube Station]], [[Echo Station]], and [[Pubby Station]] for details and maps.
 
 ## Custom other things
 
@@ -38,4 +38,4 @@ Check [[Lima Station]], [[Cube Station]], [[IceCube Station]], and [[Echo Statio
 
 * Russ branding, including voice lines by Big Man Tyrone! Get out of here /tg/ references
 * Shuttle voting when rounds run long, more power to the people
-* Spirit board - talk to ghosts!
+* Spirit board - talk to ghosts! Found in the chapel and ghost orbit menu.
