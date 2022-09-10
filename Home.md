@@ -1,6 +1,6 @@
 Welcome to the RussStation wiki! RussStation is a /tg/station derivative but has a lot of custom content. This wiki is a supplement to the [/tg/ wiki](https://tgstation13.org/wiki/Main_Page). Be aware that we aren't constantly up to date and their wiki may be inaccurate.
 
-Up to date with /tg/ as of March 13th, 2022. Latest merged content can be viewed [here](https://github.com/tgstation/tgstation/pulls?q=is%3Apr+merged%3A2022-02-06..2022-03-13). Don't forget to [read the rules](https://honksquad.com/ss13/)!
+Up to date with /tg/ as of August 3rd, 2022. Latest merged content can be viewed [here](https://github.com/tgstation/tgstation/pulls?q=is%3Apr+merged%3A2022-03-13..2022-08-03). Don't forget to [read the rules](https://honksquad.com/ss13/)!
 
 # RussStation Exclusive Content
 
