@@ -51,3 +51,10 @@
     Reagents: Nothing 0.5
 
     Harvests into random things (damn near anything)
+* Banfetti
+
+    Traits: Farceur Emission (plant confetti), Slippery, Repeatable harvest
+
+    Reagents: Laughter 0.1, Nutriment 0.02
+
+    Banana mutation 
