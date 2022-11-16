@@ -19,12 +19,12 @@
 ## About Lavaland Dwarfs 
 ![Portal](https://i.imgur.com/X8aFTxI.png)
 
-Dwarf's are a playable race in the ghost spawners menu exclusive to Lavaland only, this means they do not show up on Iceland. Dwarf's take pride in mining, building, fighting and creating terrifying structures that'll awestruck even the most brave of adventurer's, it is in their blood after all. When Dwarf's aren't being a force against nature they love to partake in beer crawling, this allows them to regain their strength.
+Dwarf's are a playable race in the ghost spawners menu. Dwarf's take pride in mining, building, fighting and creating terrifying structures that'll awestruck even the most brave of adventurer's, it is in their blood after all. When Dwarf's aren't being a force against nature they love to partake in beer crawling, this allows them to regain their strength.
 
 ## Your Home
 The embarkment is divided into sections. To the southwest is a metalworking area with an anvil and smelter, along with the required tools to operate them. The northwest area is the dormitory where the Dwarf ghost spawners are located. A growing area is also located on a sandy patch where you can grow mushrooms for food or wood, along with the main water source of the embarkment. The northeastern area is where you can find cows which are the main source of leather, bones and meat.
 
-## Smelting 101 for Peasant's
+## Smelting 101 for Peasants
 ![Logs](https://i.imgur.com/azrjoBt.png)![Smelter](https://i.imgur.com/TxqdO8E.png)![Smelter](https://i.imgur.com/61eeCZ2.gif)
 
 When using a smelter you need to fuel it by adding logs, the capacity for fuel is 20 units and each log adds 5 units of fuel to the smelter. Once fueled up you need to put a crucible into the smelter in order to be able to melt ore, 1 unit of fuel is used for every 1 piece of ore put into the smelter, and 5 pieces of ore is needed to fill a crucible to the brim. 
