@@ -22,7 +22,7 @@ An app is available on NtOS devices such as your PDA called Crypto Assistant. Th
 
 The top includes details such as the exchange rate and wallet, which determines how much crypto the station owns and how many NT credits each is worth. Work Units Required describes how much mining effort is required for the next payout. Totals are available, and the market volatility represents how likely it is that a crypto event will occur. These events can shake up the market and are key to huge payouts. The history section is updated once a minute and shows how much progress was mined each minute, how much crypto was paid out, and how the exchange rate is changing. The numbers on the legend describe the value at the top of the chart for scale.
 
-## Cashing Out
+### Cashing Out
 
 Crypto earned must be exchanged to credits to be useful to the crew. Any head of staff may perform a cash out, which will convert the *entire* wallet amount at the current exchange rate. Will you make early cash outs to fund further mining, or wait for a huge market boom? Be careful, the market will only boom so many times in one shift- you might miss your chance and your coin will become worthless!
 
@@ -32,7 +32,28 @@ Crypto earned must be exchanged to credits to be useful to the crew. Any head of
 
 You've constructed some rigs but they're getting nowhere. What now? Shove a bunch of graphics cards in! Graphics cards will release after certain mining thresholds have been met, and are available for purchase from cargo. Cards can get kinda spendy, but they're vastly more efficient than individual empty rigs. Cards will increase the power consumption of a rig which will increase performance, and each rig can hold up to 4 cards. Whenever a new card is released, you'll want to sink some money into upgrading your rigs. Progress required for payouts increases each time and weaker equipment just won't cut it eventually.
 
-## Optimizing Performance
+### Graphics cards
+
+* Basic graphics card
+  * Unlocked immediately (at first event, may take a few minutes after turning on rigs)
+  * 1000 credits
+  * 2x power rating
+* Intermediate graphics card
+  * Unlocked at 50,000 mining progress
+  * 2000 credits
+  * 5x power rating
+* Advanced graphics card
+  * Unlocked at 150,000 mining progress
+  * 4000 credits
+  * 8x power rating
+* Experimental graphics card
+  * Unlocked at 400,000 mining progress
+  * 6000 credits
+  * 12x power rating
+
+## Optimizing performance
+
+### Atmospherics
 
 To take your mining to the next level, you're going to need to cool the rigs. Rigs operate most efficiently at near-absolute-zero temperatures, and even cooling them halfway there will help a lot. Inspecting your rig with a gas analyzer will tell you the temperature of the rig along with other useful information. Freon present in the air will provide an extra bonus to production rates and can help get your rigs to a colder temperature.
 
@@ -48,7 +69,7 @@ Super Coolant is a new chem that can be created from cryostylane and hollow wate
 
 ![coolant readout on a rig](https://user-images.githubusercontent.com/6422050/205456441-ba242734-3e4c-4886-975d-691f9809513b.png)
 
-### Calculation Details
+### Calculation details
 
 The mining progress calculation is as follows:
 
