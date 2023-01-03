@@ -20,7 +20,7 @@ An app is available on NtOS devices such as your PDA called Crypto Assistant. Th
 
 ![crypto app showing details and graphs](https://cdn.discordapp.com/attachments/1040274332758327307/1048342026707537950/image.png)
 
-The top includes details such as the exchange rate and wallet, which determines how much crypto the station owns and how many NT credits each is worth. Work Units Required describes how much mining effort is required for the next payout. Totals are available, and the market volatility represents how likely it is that a crypto event will occur. These events can shake up the market and are key to huge payouts. The history section is updated once a minute and shows how much progress was mined each minute, how much crypto was paid out, and how the exchange rate is changing. The numbers on the legend describe the value at the top of the chart for scale.
+The top includes details such as the exchange rate and wallet, which determines how much crypto the station owns and how many NT credits each is worth. Work Units Required describes how much mining effort is required for the next payout. Totals are available, and the market volatility represents how likely it is that a crypto event will occur. These events can shake up the market and are key to huge payouts. The history section is updated once a minute and shows how much progress was mined each minute, how much crypto was paid out, and how the exchange rate is changing. The numbers on the legend describe the value at the top of the chart for scale. The rigs section lists active mining rigs and their live performance.
 
 ### Cashing Out
 
@@ -35,35 +35,45 @@ You've constructed some rigs but they're getting nowhere. What now? Shove a bunc
 ### Graphics cards
 
 * Basic graphics card
-  * Unlocked immediately (at first event, may take a few minutes after turning on rigs)
+  * Unlocked at round start
   * 1000 credits
   * 2x power rating
+  * 0x overclock
 * Intermediate graphics card
   * Unlocked at 50,000 mining progress
   * 2000 credits
   * 5x power rating
+  * 1.5x overclock
 * Advanced graphics card
   * Unlocked at 150,000 mining progress
   * 4000 credits
   * 8x power rating
+  * 4x overclock
 * Experimental graphics card
   * Unlocked at 400,000 mining progress
   * 6000 credits
   * 12x power rating
+  * 12x overclock
 
 ## Optimizing performance
 
 ### Atmospherics
 
-To take your mining to the next level, you're going to need to cool the rigs. Rigs operate most efficiently at near-absolute-zero temperatures, and even cooling them halfway there will help a lot. Inspecting your rig with a gas analyzer will tell you the temperature of the rig along with other useful information. Freon present in the air will provide an extra bonus to production rates and can help get your rigs to a colder temperature.
+To take your mining to the next level, you're going to need to cool the rigs. Rigs operate most efficiently below 100K, and even cooling them halfway there will help a lot. This temperature index increases the power draw, which directly increases performance. There is also a nice bonus for keeping the rig near 69K, up to double the performance. Inspecting your rig with a gas analyzer will tell you the temperature of the rig along with other useful information. Freon no longer gives a direct bonus but can still help get your rigs to a colder temperature.
+
+### Overclocking
+
+Graphics cards support overclocking to pump out even more coin. Each tier of card supports a different amount. When clicking on a mining rig, you will be able to set the overclock amount based on the cards present. However, overclocking requires liquid cooling to operate properly. If the overclock amount is more than the liquid coolants support, your performance will plummet.
+
+![rig interface](https://user-images.githubusercontent.com/6422050/210204350-181a929b-6d02-4f36-aa67-0492076ba51f.png)
 
 ### Coolants
 
-Additionally, rigs are fitted with liquid cooling systems that will help get more heat out of the rigs and into the environment. There are a variety of valid coolants, which will be slowly consumed while the rig is operating. Coolants make a huge difference, but even if you can't get help from chem you can throw in some plain water for a significant difference.
+There are a variety of valid coolants, which will be slowly consumed while the rig is operating. Rigs support plumbing connections to make coolant refilling easier. The amount of overclock supported by each coolant is (at max purity):
 
-* Water: 0.1 bonus
-* Cryostylane: 0.5 bonus
-* Super Coolant: 1.0 bonus
+* Water: 30%
+* Cryostylane: 70%
+* Super Coolant: 100%
 
 Super Coolant is a new chem that can be created from cryostylane and hollow water (from lavaland), with bluespace dust as a catalyst.
 
@@ -73,11 +83,19 @@ Super Coolant is a new chem that can be created from cryostylane and hollow wate
 
 The mining progress calculation is as follows:
 
-* ideal temperature = (cosmic microwave background) 3 Kelvin-ish
-* temperature index [0ish, 2.2ish] = `(ideal temp / abs(current temp - ideal temp)) ^ 0.2`; so it is 1 when you're 50 degrees from ideal, slowly shrinks above that temp and quickly grows below it
-* power consumed = `base 500W * cards' power ratings * temperature index`; at low temps rigs use extra power for more performance
-* dissipation index/coolant factor [0.1, 1.1] = `0.1 + sum of coolants: reagent amount / total volume * coolant purity * coolant multiplier`; better purer coolants = bigger number, also don't dilute with unrelated chems
-* dissipated heat = `power consumed * coolant factor`; this is how much heat we release into the air. unreleased heat impairs performance significantly
-* freon bonus [0, 0.5] = `min(freon content / 100 moles * 0.5, 0.5)`; bonus factor for freon up to 100 moles
-* freon consumed = `1 mole * freon bonus`; can't just make a can and forget
-* progress = `dissipated heat * (1 + freon bonus)`
+* base power = `1000W * (sum power rating of cards + 1)`
+* coolant factor [0, 1] = `sum of coolants: reagent amount / total volume * coolant purity * coolant multiplier`; better purer coolants = bigger number, also don't dilute with unrelated chems
+* optimal overclock = `max overclock * coolant factor`
+* overclock penalty = `(overclock - optimal + 1000) / 1000` if overclock is greater than optimal
+* temperature index [0, 2] = `(e ^ (-0.005 * (temp - 560))) / 10` above 100K or `1 + e ^ (-(((temp - 69) / 5) ^ 2))` below 100K (see graph 1)
+* power consumed = `(base power + overclock) * temp index` (this is also the released heat)
+* raw progress = `power consumed / overclock penalty`
+* progress = `raw progress / 2 + (raw progress / 500) ^ 2` (see graph 2)
+
+Temperature index
+
+![temperature graph](https://user-images.githubusercontent.com/6422050/210205335-780c5748-3c57-49d2-8bf9-607cf25fc284.png)
+
+Progress curve
+
+![progress graph](https://user-images.githubusercontent.com/6422050/210205832-f6a17f0c-ec06-49eb-b26b-5830edbee43d.png)
