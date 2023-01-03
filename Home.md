@@ -19,6 +19,7 @@ Check [[Lima Station]], [[Cube Station]], [[IceCube Station]], [[Echo Station]],
 * [[Plants and Seeds]]
 * [[Supply]]
 * [[Skaven]]
+* [[Crypto Mining]]
 
 ## Animals
 
